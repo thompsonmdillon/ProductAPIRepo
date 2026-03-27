@@ -1,0 +1,2 @@
+C:\Users\Thompson\OneDrive\Desktop\CIS_3374\ProductsApp\ProductsApp.Test\obj\Debug\ProductsApp.Test.csproj.AssemblyReference.cache
+C:\Users\Thompson\OneDrive\Desktop\CIS_3374\ProductsApp\ProductsApp.Test\obj\Debug\ProductsApp.Test.csproj.CoreCompileInputs.cache

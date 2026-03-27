@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AB0B5AC-65AB-4517-9EB1-1AC2C2A60248}|ProductsApp.Test\\ProductsApp.Tests.csproj|c:\\users\\thompson\\onedrive\\desktop\\cis_3374\\productsapp\\productsapp.test\\testsimpleproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AB0B5AC-65AB-4517-9EB1-1AC2C2A60248}|ProductsApp.Test\\ProductsApp.Tests.csproj|solutionrelative:productsapp.test\\testsimpleproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708A047-9685-490F-9D63-04A427602A54}|ProductsApp\\ProductsApp.csproj|c:\\users\\thompson\\onedrive\\desktop\\cis_3374\\productsapp\\productsapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708A047-9685-490F-9D63-04A427602A54}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708A047-9685-490F-9D63-04A427602A54}|ProductsApp\\ProductsApp.csproj|c:\\users\\thompson\\onedrive\\desktop\\cis_3374\\productsapp\\productsapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708A047-9685-490F-9D63-04A427602A54}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestSimpleProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp.Test\\TestSimpleProductController.cs",
+              "RelativeDocumentMoniker": "ProductsApp.Test\\TestSimpleProductController.cs",
+              "ToolTip": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp.Test\\TestSimpleProductController.cs",
+              "RelativeToolTip": "ProductsApp.Test\\TestSimpleProductController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T20:16:28.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp\\Models\\Product.cs",
+              "RelativeToolTip": "ProductsApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T20:13:16.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Thompson\\OneDrive\\Desktop\\CIS_3374\\ProductsApp\\ProductsApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductsApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T20:13:05.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
