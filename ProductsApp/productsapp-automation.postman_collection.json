@@ -95,13 +95,13 @@
               "    pm.expect(jsonData.Id).to.equal(1);\r",
               "});\r",
               "pm.test(\"Product 1 Name\", () => {\r",
-              "    pm.expect(jsonData.Name).to.equal(\"Tomato Soup\");\r",
+              "    pm.expect(jsonData.Name).to.equal(\"Potato Soup\");\r",
               "});\r",
               "pm.test(\"Product 1 Category\", () => {\r",
-              "    pm.expect(jsonData.Category).to.equal(\"Groceries\");\r",
+              "    pm.expect(jsonData.Category).to.equal(\"Schmoceries\");\r",
               "});\r",
               "pm.test(\"Product 1 Price\", () => {\r",
-              "    pm.expect(jsonData.Price).to.equal(1.0);\r",
+              "    pm.expect(jsonData.Price).to.equal(42.0);\r",
               "});\r",
               "\r",
               "pm.test(\"response to be 200 OK\", () => {\r",
@@ -111,6 +111,13 @@
             "type": "text/javascript",
             "packages": {},
             "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "packages": {},
+            "type": "text/javascript"
           }
         }
       ],
